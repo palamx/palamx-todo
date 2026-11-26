@@ -2,7 +2,7 @@
   {
     "id": "core-1",
     "title": "🎯 เคาะจุดยืนตัวตนให้ชัด: สาวการ์ดเกมที่ติดเกมนิดหน่อย",
-    "desc": "ชู Pokémon / MTG เป็นแกนหลัก + เกม Variety เสริมภาพลักษณ์สาวป่วนขี้สงสัย ชวนแชทป้ายยา",
+    "desc": "ชู Pokémon / MTG เป็นแกนหลัก + เกม Nintendo Switch เสริมภาพลักษณ์สาวป่วนขี้สงสัย ชวนแชทป้ายยา",
     "cat": "core",
     "isThisWeek": true,
     "completed": true,
@@ -11,8 +11,8 @@
   },
   {
     "id": "core-2",
-    "title": "📄 อัปเดต Rate Card V1 รับงานสปอนเซอร์",
-    "desc": "แยกเรต Shorts vs Long-form, เงื่อนไข Gen Code 30 วัน, เพิ่มแพ็กเกจ Bundle",
+    "title": "📄 อัปเดต Rate Card V1 รับงานสปอนเซอร์ (ซิงค์ YT Shorts 1,000.-)",
+    "desc": "ซิงค์ราคาให้ตรงกับ PNG (YT Shorts 1,000.-, Pack A 2,500.-, Pack B 3,200.-) + ใส่อีเมล pretzelpampam@gmail.com",
     "cat": "core",
     "isThisWeek": true,
     "completed": true,
@@ -301,8 +301,8 @@
   },
   {
     "id": "content-repurpose",
-    "title": "✂️ ระบบตัดคลิปยาว 15-20 นาที (Repurposing Pipeline)",
-    "desc": "คัดไฮไลท์ช่วงกิจกรรมสตรีมวันศุกร์ ตัดเดดแอร์ ปล่อยลง YouTube วันพุธถัดไป",
+    "title": "✂️ ตัดไฮไลต์ 1-to-4 จากไลฟ์สตรีม (Zelda / การ์ดเกม)",
+    "desc": "มาร์ก Timestamp ช็อตฮาหลังจบไลฟ์ แล้วตัดเป็นคลิปสั้น 45–60 วิ ลงครบ 4 ช่องทาง",
     "cat": "content",
     "isThisWeek": false,
     "completed": false,
@@ -341,8 +341,8 @@
   },
   {
     "id": "ideas-linkbio",
-    "title": "🌐 ทำเว็บ Link-in-Bio ของตัวเอง (portfolio_site)",
-    "desc": "ใช้หน้าเว็บส่วนตัวสไตล์เหลืองการ์ดเกมแทน Linktree เพื่อรวมทุกช่องทางและผลงาน",
+    "title": "🌐 Deploy เว็บ Link-in-Bio (05_portfolio_site) & ซิงค์ bit.ly",
+    "desc": "เว็บ 05_portfolio_site/index.html ใส่ลิงก์จริง + อีเมล + ธีมเหลืองอ่อนสายดื้อแล้ว เหลือนำขึ้นโฮสต์/ซิงค์กับ bit.ly/palamx-portfolio",
     "cat": "ideas",
     "isThisWeek": false,
     "completed": false,
@@ -351,18 +351,8 @@
   },
   {
     "id": "ideas-mediakit",
-    "title": "📊 ทำ Media Kit V1 แบบ PDF พร้อมสถิติรายไตรมาส",
+    "title": "📊 ทำ Media Kit V1 แบบ PDF พร้อมสถิติล่าสุด",
     "desc": "เตรียมเอกสารแนะนำช่องแบบมืออาชีพสำหรับส่งให้แบรนด์และเอเจนซี่",
-    "cat": "ideas",
-    "isThisWeek": false,
-    "completed": false,
-    "isOpen": false,
-    "subtasks": []
-  },
-  {
-    "id": "ideas-cosplay",
-    "title": "🎭 สตรีมแต่งตัวล้อเลียนตัวละครอนิเมะในโอกาสพิเศษ",
-    "desc": "ไอเดียชุดคอสเพลย์/พรอปกวนๆ ดึงมู้ดอนิเมะญี่ปุ่นมาสร้างสีสันในไลฟ์",
     "cat": "ideas",
     "isThisWeek": false,
     "completed": false,
@@ -382,7 +372,7 @@
   {
     "id": "etc-backup",
     "title": "💾 สำรองไฟล์ Footage งานแข่งลง External Drive",
-    "desc": "จัดระเบียบโฟลเดอร์ไฟล์วิดีโอ แยกตามช็อตและวันที่เพื่อความสะดวกในการตัดต่อ",
+    "desc": "จัดระเบียบโฟลเดอร์ไฟล์วิดีโอใน 03_video_projects/_raw_and_cache/ เพื่อความสะดวกในการตัดต่อ",
     "cat": "etc",
     "isThisWeek": false,
     "completed": false,
@@ -392,7 +382,7 @@
   {
     "id": "routine-monthly-followers",
     "title": "📊 อัปเดตยอดผู้ติดตาม & สถิติรายเดือน (ต้นสัปดาห์แรกของเดือน)",
-    "desc": "บันทึกตัวเลข Followers ล่าสุดทุกแพลตฟอร์ม อัปเดตลง Portfolio (bit.ly/palamx-portfolio) และติดตาม KPI ประจำเดือน",
+    "desc": "บันทึกตัวเลข Followers ล่าสุดทุกแพลตฟอร์มลง 01_brand_and_ops/rate_card_and_mediakit.md และ 05_portfolio_site",
     "cat": "etc",
     "isThisWeek": false,
     "completed": false,
@@ -400,12 +390,12 @@
     "subtasks": [
       {
         "id": "sub-mf-1",
-        "title": "เช็กสถิติ YouTube, IG, TikTok, FB, Twitch",
+        "title": "เช็กสถิติ YouTube, IG, TikTok, FB, Discord",
         "completed": false
       },
       {
         "id": "sub-mf-2",
-        "title": "อัปเดตตัวเลขใน Portfolio (bit.ly/palamx-portfolio) & Rate Card/Media Kit",
+        "title": "อัปเดตตัวเลขใน rate_card_and_mediakit.md & Portfolio",
         "completed": false
       },
       {
